@@ -65,3 +65,29 @@
 1. 交付物真实可运行，已提交进 Git
 2. 能用一段话说清「我做了什么、为什么这么做」
 3. 遇到问题能描述清楚，并借助 AI 工具解决
+
+## 参考资料与升级目标（2026-08-25 确定）
+
+策略：借鉴开源项目的思路，用最新框架复现核心内容，再升级扩展为自有项目。
+
+参考项目（只读学习，不直接复制，不并入本仓库）：
+
+- LangChain-ReAct-Agent：ReAct 循环、工具调用、模块化架构
+  https://github.com/lhh737/LangChain-ReAct-Agent
+- KnowledgeBase-RAG-LLM-System：文档加载、切分、向量库、检索问答
+  https://github.com/lhh737/KnowledgeBase-RAG-LLM-System
+
+### 需要掌握的核心内容
+
+- RAG 管线：加载 → 切分 → 向量化 → 检索 → 生成
+- ReAct 循环：Thought → Action → Observation
+- 工具定义与调用、动态提示词、模块化架构、配置驱动
+
+### 升级方向（对标 JD）
+
+- [ ] Skills 体系 / Skill Registry（能力注册与动态调度）
+- [ ] 渐进式上下文管理（按任务阶段动态加载上下文）
+- [ ] Planning 任务拆解
+- [ ] 异常处理（重试 / 回滚）
+- [ ] Multi-Agent 协作
+- [ ] 测试、日志、CI 等工程化完善
